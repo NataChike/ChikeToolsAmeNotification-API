@@ -1,0 +1,712 @@
+[
+  {
+    "prefecture": "三重県",
+    "city": "尾鷲",
+    "city_code": "240020"
+  },
+  {
+    "prefecture": "三重県",
+    "city": "津",
+    "city_code": "240010"
+  },
+  {
+    "prefecture": "京都府",
+    "city": "京都",
+    "city_code": "260010"
+  },
+  {
+    "prefecture": "京都府",
+    "city": "舞鶴",
+    "city_code": "260020"
+  },
+  {
+    "prefecture": "佐賀県",
+    "city": "伊万里",
+    "city_code": "410020"
+  },
+  {
+    "prefecture": "佐賀県",
+    "city": "佐賀",
+    "city_code": "410010"
+  },
+  {
+    "prefecture": "兵庫県",
+    "city": "神戸",
+    "city_code": "280010"
+  },
+  {
+    "prefecture": "兵庫県",
+    "city": "豊岡",
+    "city_code": "280020"
+  },
+  {
+    "prefecture": "千葉県",
+    "city": "千葉",
+    "city_code": "120010"
+  },
+  {
+    "prefecture": "千葉県",
+    "city": "銚子",
+    "city_code": "120020"
+  },
+  {
+    "prefecture": "千葉県",
+    "city": "館山",
+    "city_code": "120030"
+  },
+  {
+    "prefecture": "和歌山県",
+    "city": "和歌山",
+    "city_code": "300010"
+  },
+  {
+    "prefecture": "和歌山県",
+    "city": "潮岬",
+    "city_code": "300020"
+  },
+  {
+    "prefecture": "埼玉県",
+    "city": "さいたま",
+    "city_code": "110010"
+  },
+  {
+    "prefecture": "埼玉県",
+    "city": "熊谷",
+    "city_code": "110020"
+  },
+  {
+    "prefecture": "埼玉県",
+    "city": "秩父",
+    "city_code": "110030"
+  },
+  {
+    "prefecture": "大分県",
+    "city": "中津",
+    "city_code": "440020"
+  },
+  {
+    "prefecture": "大分県",
+    "city": "佐伯",
+    "city_code": "440040"
+  },
+  {
+    "prefecture": "大分県",
+    "city": "大分",
+    "city_code": "440010"
+  },
+  {
+    "prefecture": "大分県",
+    "city": "日田",
+    "city_code": "440030"
+  },
+  {
+    "prefecture": "大阪府",
+    "city": "大阪",
+    "city_code": "270000"
+  },
+  {
+    "prefecture": "奈良県",
+    "city": "奈良",
+    "city_code": "290010"
+  },
+  {
+    "prefecture": "奈良県",
+    "city": "風屋",
+    "city_code": "290020"
+  },
+  {
+    "prefecture": "宮城県",
+    "city": "仙台",
+    "city_code": "040010"
+  },
+  {
+    "prefecture": "宮城県",
+    "city": "白石",
+    "city_code": "040020"
+  },
+  {
+    "prefecture": "宮崎県",
+    "city": "宮崎",
+    "city_code": "450010"
+  },
+  {
+    "prefecture": "宮崎県",
+    "city": "延岡",
+    "city_code": "450020"
+  },
+  {
+    "prefecture": "宮崎県",
+    "city": "都城",
+    "city_code": "450030"
+  },
+  {
+    "prefecture": "宮崎県",
+    "city": "高千穂",
+    "city_code": "450040"
+  },
+  {
+    "prefecture": "富山県",
+    "city": "伏木",
+    "city_code": "160020"
+  },
+  {
+    "prefecture": "富山県",
+    "city": "富山",
+    "city_code": "160010"
+  },
+  {
+    "prefecture": "山口県",
+    "city": "下関",
+    "city_code": "350010"
+  },
+  {
+    "prefecture": "山口県",
+    "city": "山口",
+    "city_code": "350020"
+  },
+  {
+    "prefecture": "山口県",
+    "city": "柳井",
+    "city_code": "350030"
+  },
+  {
+    "prefecture": "山口県",
+    "city": "萩",
+    "city_code": "350040"
+  },
+  {
+    "prefecture": "山形県",
+    "city": "山形",
+    "city_code": "060010"
+  },
+  {
+    "prefecture": "山形県",
+    "city": "新庄",
+    "city_code": "060040"
+  },
+  {
+    "prefecture": "山形県",
+    "city": "米沢",
+    "city_code": "060020"
+  },
+  {
+    "prefecture": "山形県",
+    "city": "酒田",
+    "city_code": "060030"
+  },
+  {
+    "prefecture": "山梨県",
+    "city": "河口湖",
+    "city_code": "190020"
+  },
+  {
+    "prefecture": "山梨県",
+    "city": "甲府",
+    "city_code": "190010"
+  },
+  {
+    "prefecture": "岐阜県",
+    "city": "岐阜",
+    "city_code": "210010"
+  },
+  {
+    "prefecture": "岐阜県",
+    "city": "高山",
+    "city_code": "210020"
+  },
+  {
+    "prefecture": "岡山県",
+    "city": "岡山",
+    "city_code": "330010"
+  },
+  {
+    "prefecture": "岡山県",
+    "city": "津山",
+    "city_code": "330020"
+  },
+  {
+    "prefecture": "岩手県",
+    "city": "大船渡",
+    "city_code": "030030"
+  },
+  {
+    "prefecture": "岩手県",
+    "city": "宮古",
+    "city_code": "030020"
+  },
+  {
+    "prefecture": "岩手県",
+    "city": "盛岡",
+    "city_code": "030010"
+  },
+  {
+    "prefecture": "島根県",
+    "city": "松江",
+    "city_code": "320010"
+  },
+  {
+    "prefecture": "島根県",
+    "city": "浜田",
+    "city_code": "320020"
+  },
+  {
+    "prefecture": "島根県",
+    "city": "西郷",
+    "city_code": "320030"
+  },
+  {
+    "prefecture": "広島県",
+    "city": "広島",
+    "city_code": "340010"
+  },
+  {
+    "prefecture": "広島県",
+    "city": "庄原",
+    "city_code": "340020"
+  },
+  {
+    "prefecture": "徳島県",
+    "city": "徳島",
+    "city_code": "360010"
+  },
+  {
+    "prefecture": "徳島県",
+    "city": "日和佐",
+    "city_code": "360020"
+  },
+  {
+    "prefecture": "愛媛県",
+    "city": "宇和島",
+    "city_code": "380030"
+  },
+  {
+    "prefecture": "愛媛県",
+    "city": "新居浜",
+    "city_code": "380020"
+  },
+  {
+    "prefecture": "愛媛県",
+    "city": "松山",
+    "city_code": "380010"
+  },
+  {
+    "prefecture": "愛知県",
+    "city": "名古屋",
+    "city_code": "230010"
+  },
+  {
+    "prefecture": "愛知県",
+    "city": "豊橋",
+    "city_code": "230020"
+  },
+  {
+    "prefecture": "新潟県",
+    "city": "新潟",
+    "city_code": "150010"
+  },
+  {
+    "prefecture": "新潟県",
+    "city": "相川",
+    "city_code": "150040"
+  },
+  {
+    "prefecture": "新潟県",
+    "city": "長岡",
+    "city_code": "150020"
+  },
+  {
+    "prefecture": "新潟県",
+    "city": "高田",
+    "city_code": "150030"
+  },
+  {
+    "prefecture": "東京都",
+    "city": "八丈島",
+    "city_code": "130030"
+  },
+  {
+    "prefecture": "東京都",
+    "city": "大島",
+    "city_code": "130020"
+  },
+  {
+    "prefecture": "東京都",
+    "city": "東京",
+    "city_code": "130010"
+  },
+  {
+    "prefecture": "東京都",
+    "city": "父島",
+    "city_code": "130040"
+  },
+  {
+    "prefecture": "栃木県",
+    "city": "大田原",
+    "city_code": "090020"
+  },
+  {
+    "prefecture": "栃木県",
+    "city": "宇都宮",
+    "city_code": "090010"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "与那国島",
+    "city_code": "474020"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "久米島",
+    "city_code": "471030"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "南大東",
+    "city_code": "472000"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "名護",
+    "city_code": "471020"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "宮古島",
+    "city_code": "473000"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "石垣島",
+    "city_code": "474010"
+  },
+  {
+    "prefecture": "沖縄県",
+    "city": "那覇",
+    "city_code": "471010"
+  },
+  {
+    "prefecture": "滋賀県",
+    "city": "大津",
+    "city_code": "250010"
+  },
+  {
+    "prefecture": "滋賀県",
+    "city": "彦根",
+    "city_code": "250020"
+  },
+  {
+    "prefecture": "熊本県",
+    "city": "人吉",
+    "city_code": "430040"
+  },
+  {
+    "prefecture": "熊本県",
+    "city": "熊本",
+    "city_code": "430010"
+  },
+  {
+    "prefecture": "熊本県",
+    "city": "牛深",
+    "city_code": "430030"
+  },
+  {
+    "prefecture": "熊本県",
+    "city": "阿蘇乙姫",
+    "city_code": "430020"
+  },
+  {
+    "prefecture": "石川県",
+    "city": "輪島",
+    "city_code": "170020"
+  },
+  {
+    "prefecture": "石川県",
+    "city": "金沢",
+    "city_code": "170010"
+  },
+  {
+    "prefecture": "神奈川県",
+    "city": "小田原",
+    "city_code": "140020"
+  },
+  {
+    "prefecture": "神奈川県",
+    "city": "横浜",
+    "city_code": "140010"
+  },
+  {
+    "prefecture": "福井県",
+    "city": "敦賀",
+    "city_code": "180020"
+  },
+  {
+    "prefecture": "福井県",
+    "city": "福井",
+    "city_code": "180010"
+  },
+  {
+    "prefecture": "福岡県",
+    "city": "久留米",
+    "city_code": "400040"
+  },
+  {
+    "prefecture": "福岡県",
+    "city": "八幡",
+    "city_code": "400020"
+  },
+  {
+    "prefecture": "福岡県",
+    "city": "福岡",
+    "city_code": "400010"
+  },
+  {
+    "prefecture": "福岡県",
+    "city": "飯塚",
+    "city_code": "400030"
+  },
+  {
+    "prefecture": "福島県",
+    "city": "小名浜",
+    "city_code": "070020"
+  },
+  {
+    "prefecture": "福島県",
+    "city": "福島",
+    "city_code": "070010"
+  },
+  {
+    "prefecture": "福島県",
+    "city": "若松",
+    "city_code": "070030"
+  },
+  {
+    "prefecture": "秋田県",
+    "city": "横手",
+    "city_code": "050020"
+  },
+  {
+    "prefecture": "秋田県",
+    "city": "秋田",
+    "city_code": "050010"
+  },
+  {
+    "prefecture": "群馬県",
+    "city": "みなかみ",
+    "city_code": "100020"
+  },
+  {
+    "prefecture": "群馬県",
+    "city": "前橋",
+    "city_code": "100010"
+  },
+  {
+    "prefecture": "茨城県",
+    "city": "土浦",
+    "city_code": "080020"
+  },
+  {
+    "prefecture": "茨城県",
+    "city": "水戸",
+    "city_code": "080010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "旭川",
+    "city_code": "012010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "留萌",
+    "city_code": "012020"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "稚内",
+    "city_code": "011000"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "函館",
+    "city_code": "017010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "室蘭",
+    "city_code": "015010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "江差",
+    "city_code": "017020"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "浦河",
+    "city_code": "015020"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "倶知安",
+    "city_code": "016030"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "岩見沢",
+    "city_code": "016020"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "札幌",
+    "city_code": "016010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "北見",
+    "city_code": "013020"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "帯広",
+    "city_code": "014030"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "根室",
+    "city_code": "014010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "紋別",
+    "city_code": "013030"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "網走",
+    "city_code": "013010"
+  },
+  {
+    "prefecture": "北海道",
+    "city": "釧路",
+    "city_code": "014020"
+  },
+  {
+    "prefecture": "長崎県",
+    "city": "佐世保",
+    "city_code": "420020"
+  },
+  {
+    "prefecture": "長崎県",
+    "city": "厳原",
+    "city_code": "420030"
+  },
+  {
+    "prefecture": "長崎県",
+    "city": "福江",
+    "city_code": "420040"
+  },
+  {
+    "prefecture": "長崎県",
+    "city": "長崎",
+    "city_code": "420010"
+  },
+  {
+    "prefecture": "長野県",
+    "city": "松本",
+    "city_code": "200020"
+  },
+  {
+    "prefecture": "長野県",
+    "city": "長野",
+    "city_code": "200010"
+  },
+  {
+    "prefecture": "長野県",
+    "city": "飯田",
+    "city_code": "200030"
+  },
+  {
+    "prefecture": "青森県",
+    "city": "むつ",
+    "city_code": "020020"
+  },
+  {
+    "prefecture": "青森県",
+    "city": "八戸",
+    "city_code": "020030"
+  },
+  {
+    "prefecture": "青森県",
+    "city": "青森",
+    "city_code": "020010"
+  },
+  {
+    "prefecture": "静岡県",
+    "city": "三島",
+    "city_code": "220030"
+  },
+  {
+    "prefecture": "静岡県",
+    "city": "浜松",
+    "city_code": "220040"
+  },
+  {
+    "prefecture": "静岡県",
+    "city": "網代",
+    "city_code": "220020"
+  },
+  {
+    "prefecture": "静岡県",
+    "city": "静岡",
+    "city_code": "220010"
+  },
+  {
+    "prefecture": "香川県",
+    "city": "高松",
+    "city_code": "370000"
+  },
+  {
+    "prefecture": "高知県",
+    "city": "室戸岬",
+    "city_code": "390020"
+  },
+  {
+    "prefecture": "高知県",
+    "city": "清水",
+    "city_code": "390030"
+  },
+  {
+    "prefecture": "高知県",
+    "city": "高知",
+    "city_code": "390010"
+  },
+  {
+    "prefecture": "鳥取県",
+    "city": "米子",
+    "city_code": "310020"
+  },
+  {
+    "prefecture": "鳥取県",
+    "city": "鳥取",
+    "city_code": "310010"
+  },
+  {
+    "prefecture": "鹿児島県",
+    "city": "名瀬",
+    "city_code": "460040"
+  },
+  {
+    "prefecture": "鹿児島県",
+    "city": "種子島",
+    "city_code": "460030"
+  },
+  {
+    "prefecture": "鹿児島県",
+    "city": "鹿児島",
+    "city_code": "460010"
+  },
+  {
+    "prefecture": "鹿児島県",
+    "city": "鹿屋",
+    "city_code": "460020"
+  }
+]
