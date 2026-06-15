@@ -1,6 +1,6 @@
 import jwt
 from datetime import datetime, timedelta, timezone
-from ..config.settings import SECRET_KEY
+from ..config.settings import SUPABASE_JWT_SECRET
 ALGORITHM = "HS256"
 
 
@@ -13,6 +13,6 @@ def create_access_token(user_id: int):
 
     return jwt.encode(
         payload,
-        SECRET_KEY,
+        SUPABASE_JWT_SECRET,
         algorithm=ALGORITHM
     )
