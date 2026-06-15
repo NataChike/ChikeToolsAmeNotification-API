@@ -35,7 +35,7 @@ class NotificationService:
     def notify(target: dict):
         message = None
         ## 雨通知無効化の場合何もしない
-        if target["ame_notification_enable"] == False:
+        if target["ame_notification_enabled"] == False:
             return
         
         user_profile = UserProfileService.get_user_profile(target["user_id"])
