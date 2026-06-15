@@ -15,6 +15,7 @@ def add_notification_setting(
     request: NotificationSettingRequest,
     user_id: str = Depends(get_current_user_id)
     ):
+    print(request)
     return NotificationSettingService.add_notification_setting(
     request,
     user_id
