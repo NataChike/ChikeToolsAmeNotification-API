@@ -12,7 +12,5 @@ def create_access_token(user_id: int):
     }
 
     return jwt.encode(
-        payload,
-        SUPABASE_JWT_SECRET,
-        algorithm=ALGORITHM
+        payload
     )

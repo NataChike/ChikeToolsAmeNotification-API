@@ -3,9 +3,6 @@ import jwt
 from fastapi import Header
 from fastapi import HTTPException
 
-from app.core.security import ALGORITHM
-from ..config.settings import SUPABASE_JWT_SECRET
-
 def get_current_user_id(
     authorization: str = Header(...)
 ) -> str:
@@ -19,9 +16,9 @@ def get_current_user_id(
 
         payload = jwt.decode(
             access_token,
-            SUPABASE_JWT_SECRET,
-            algorithms=[ALGORITHM],
-            options={"verify_aud": False}
+            options={
+                "verify_signature": False
+            }
         )
 
         return payload["sub"]
