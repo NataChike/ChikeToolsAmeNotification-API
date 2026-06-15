@@ -16,7 +16,8 @@ class NotificationSettingService:
             **request.model_dump(),
             "user_id": user_id
         }
-
+        print("body:" + body)
+        print("bodytype:" + type(body["notify_time"]))
         if NotificationSettingRepository.get_by_user_id(user_id):
             return NotificationSettingRepository.update(body)
 
