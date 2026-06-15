@@ -2,6 +2,7 @@ import os
 
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
 SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+SUPABASE_JWT_SECRET = os.getenv("SUPABASE_JWT_SECRET", "")
 
 LINE_CHANNEL_ID = os.getenv("LINE_CHANNEL_ID", "")
 LINE_CHANNEL_SECRET = os.getenv("LINE_CHANNEL_SECRET", "")
@@ -18,7 +19,5 @@ WEATHER_API_BASE_URL = os.getenv(
     "WEATHER_API_BASE_URL",
     "https://weather.tsukumijima.net/api/forecast/city",
 )
-
-SECRET_KEY = os.getenv("SECRET_KEY", "")
 
 FRONTEND_URL = "https://chiketools.com/ame-notification"
