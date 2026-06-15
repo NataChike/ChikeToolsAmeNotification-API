@@ -64,6 +64,7 @@ class LineAuthService:
     @staticmethod
     async def link_line_account(user_id: str,code: str):
         token_data = await LineAuthService.get_access_token(code)
+        print(f"token_data:{token_data}", flush=True)
         profile = await LineAuthService.get_profile(token_data["access_token"])
         line_id = profile["userId"]
         already_linked = LineAuthRepository.find_by_line_id(line_id)
