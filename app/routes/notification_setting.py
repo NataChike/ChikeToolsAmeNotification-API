@@ -3,7 +3,6 @@ from fastapi import APIRouter, Depends
 from app.dependencies.auth import get_current_user_id
 from app.models.notification_setting.notification_setting_request import NotificationSettingRequest
 from app.models.notification_setting.notification_setting_response import NotificationSettingResponse
-from app.repositories.notification_setting_repository import NotificationSettingRepository
 from app.services.notification_setting_service import NotificationSettingService
 
 router = APIRouter(
