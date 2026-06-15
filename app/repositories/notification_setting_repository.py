@@ -58,7 +58,10 @@ class NotificationSettingRepository:
             timeout=10,
         )
         if response.status_code not in (200, 201):
-            raise HTTPException(status_code=500, detail="Supabase save failed")
+            raise HTTPException(
+                status_code=500,
+                detail=f"Supabase save failed: {response.text}"
+            )
 
         data = response.json()
         return data[0] if isinstance(data, list) else data
