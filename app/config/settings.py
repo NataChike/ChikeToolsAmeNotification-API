@@ -8,7 +8,7 @@ LINE_CHANNEL_SECRET = os.getenv("LINE_CHANNEL_SECRET", "")
 LINE_REDIRECT_URI = os.getenv("LINE_REDIRECT_URI", "")
 LINE_CHANNEL_ACCESS_TOKEN = os.getenv(
     "LINE_CHANNEL_ACCESS_TOKEN",
-    os.getenv("YOUR_CHANNEL_ACCESS_TOKEN", ""),
+    os.getenv("LINE_CHANNEL_ACCESS_TOKEN", ""),
 )
 
 REDIS_HOST = os.getenv("REDIS_HOST", "")
