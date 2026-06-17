@@ -23,7 +23,7 @@ REDIS_PORT = os.getenv("REDIS_PORT", "")
 
 WEATHER_API_BASE_URL = os.getenv(
     "WEATHER_API_BASE_URL",
-    "https://weather.tsukumijima.net/api/forecast/city",
+    "https://weather.tsukumijima.net/api/forecast",
 )
 
 FRONTEND_URL = "https://chiketools.com/ame-notification"
