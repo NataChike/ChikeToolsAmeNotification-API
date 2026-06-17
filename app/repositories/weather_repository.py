@@ -95,7 +95,8 @@ class WeatherRepository:
         )
 
         response.raise_for_status()
-
+        print("STATUS =", response.status_code)
+        print("BODY =", response.text)
         data = response.json()
 
         return data[0] if data else None
