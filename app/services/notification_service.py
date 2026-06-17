@@ -1,4 +1,5 @@
 from datetime import datetime
+import json
 
 from app.repositories.notification_setting_repository import (
     NotificationSettingRepository,
@@ -51,16 +52,26 @@ class NotificationService:
         
         if target["notify_day"] == 0:
             if "雨" in weather["today_telop"]:
+                chance_of_rain = json.loads(weather["today_chanceOfRain"])
                 message = (
-                    f"雨予報です☔\n"
-                    f"{weather["today_chanceOfRain"]}"
+                    f"今日の天気予報は{weather["today_telop"]}です☔\n"
+                    "降水確率は以下の通りです。\n"
+                    f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
+                    f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
+                    f"12時~18時：{chance_of_rain.get('T12_18', '--')}\n"
+                    f"18時~24時：{chance_of_rain.get('T18_24', '--')}"
                 )
 
         if target["notify_day"] == 1:
             if "雨" in weather["tomorrow_telop"]:
+                chance_of_rain = json.loads(weather["today_chanceOfRain"])
                 message = (
-                    f"雨予報です☔\n"
-                    f"{weather["tomorrow_chanceOfRain"]}"
+                    f"明日の天気予報は{weather["tomorrow_telop"]}です☔\n"
+                    "降水確率は以下の通りです。\n"
+                    f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
+                    f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
+                    f"12時~18時：{chance_of_rain.get('T12_18', '--')}\n"
+                    f"18時~24時：{chance_of_rain.get('T18_24', '--')}"
                 )
 
         if message is None:
