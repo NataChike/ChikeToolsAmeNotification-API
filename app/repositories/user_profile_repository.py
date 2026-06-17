@@ -73,7 +73,7 @@ class UserProfileRepository:
 
         current_count = (
             user.get(
-                "line_fail_count",
+                "line_fail_count_laundry",
                 0,
             )
         )
@@ -92,7 +92,7 @@ class UserProfileRepository:
                     "return=representation",
             },
             json={
-                "line_fail_count":
+                "line_fail_count_laundry":
                     current_count + 1
             },
             timeout=10,
@@ -126,7 +126,7 @@ class UserProfileRepository:
                     "return=representation",
             },
             json={
-                "line_fail_count": 0
+                "line_fail_count_laundry": 0
             },
             timeout=10,
         )
