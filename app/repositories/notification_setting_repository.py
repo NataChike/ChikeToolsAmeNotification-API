@@ -127,7 +127,10 @@ class NotificationSettingRepository:
         )
 
         if response.status_code != 200:
-            raise HTTPException(status_code=500, detail="Supabase read failed")
+            raise HTTPException(
+                status_code=response.status_code,
+                detail=response.text
+    )
 
         data = response.json()
 
