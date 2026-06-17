@@ -117,7 +117,7 @@ class NotificationSettingRepository:
         url = (
             f"{SUPABASE_URL}"
             f"/rest/v1/laundry_notification_settings"
-            f"?select=weather_city_code"
+            f"?select=city_code"
         )
 
         response = requests.get(
