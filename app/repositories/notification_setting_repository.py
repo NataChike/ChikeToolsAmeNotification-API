@@ -136,7 +136,7 @@ class NotificationSettingRepository:
 
         # 重複を除いてリストで返す
         return list({
-            row["weather_city_code"]
+            row["city_code"]
             for row in data
-            if row.get("weather_city_code")
+            if row.get("city_code")
         })
