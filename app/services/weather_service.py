@@ -31,7 +31,7 @@ class WeatherService:
             },
             timeout=10,
         )
-        logger.info(response)
+        logger.info(f"response:{response}")
         response.raise_for_status()
 
         data = response.json()
