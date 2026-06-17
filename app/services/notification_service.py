@@ -41,7 +41,7 @@ class NotificationService:
         user_profile = UserProfileService.get_user_profile(target["user_id"])
 
         ## 過去に3回通知が失敗した場合何もしない
-        if user_profile["line_fail_count"] >= 3:
+        if user_profile["line_fail_count_laundry"] >= 3:
             return
         
         weather = WeatherService.get_weather(target["weather_city_code"])
