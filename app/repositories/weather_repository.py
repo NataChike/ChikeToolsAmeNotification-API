@@ -93,10 +93,11 @@ class WeatherRepository:
                 WeatherRepository._headers(),
             timeout=10,
         )
-
-        response.raise_for_status()
+        print("URL =", url)
         print("STATUS =", response.status_code)
         print("BODY =", response.text)
+        response.raise_for_status()
+
         data = response.json()
 
         return data[0] if data else None
