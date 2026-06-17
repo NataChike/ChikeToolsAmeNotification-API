@@ -13,7 +13,7 @@ def main():
         NotificationSettingRepository
         .get_distinct_city_codes()
     )
-
+    print("city_codes =", city_codes)
     for city_code in city_codes:
 
         try:
