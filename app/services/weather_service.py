@@ -40,7 +40,6 @@ class WeatherService:
             "forecasts",
             []
         )
-        print()
         body = {
             "city_code": city_code,
             "today_telop": (
