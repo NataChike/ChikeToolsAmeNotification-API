@@ -50,14 +50,14 @@ class NotificationService:
             return  # 天気データ未取得のためスキップ
         
         if target["notify_day"] == 0:
-            if weather["today_telop"] == "雨":
+            if "雨" in weather["today_telop"]:
                 message = (
                     f"雨予報です☔\n"
                     f"{weather["today_chanceOfRain"]}"
                 )
 
         if target["notify_day"] == 1:
-            if weather["tomorrow_telop"] == "雨":
+            if "雨" in weather["tomorrow_telop"]:
                 message = (
                     f"雨予報です☔\n"
                     f"{weather["tomorrow_chanceOfRain"]}"
