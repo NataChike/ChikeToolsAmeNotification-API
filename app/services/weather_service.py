@@ -1,4 +1,5 @@
 import requests
+import logging
 from datetime import datetime, timezone
 
 from app.repositories.weather_repository import (
@@ -6,6 +7,16 @@ from app.repositories.weather_repository import (
 )
 from ..config.settings import WEATHER_API_BASE_URL
 
+logging.basicConfig(
+    level=logging.INFO,
+    format=(
+        "%(asctime)s "
+        "[%(levelname)s] "
+        "%(message)s"
+    ),
+)
+
+logger = logging.getLogger(__name__)
 class WeatherService:
 
     @staticmethod
@@ -20,7 +31,7 @@ class WeatherService:
             },
             timeout=10,
         )
-
+        logger.info(response)
         response.raise_for_status()
 
         data = response.json()
@@ -29,7 +40,7 @@ class WeatherService:
             "forecasts",
             []
         )
-
+        print()
         body = {
             "city_code": city_code,
             "today_telop": (
