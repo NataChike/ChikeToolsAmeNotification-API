@@ -44,7 +44,7 @@ class NotificationService:
         if user_profile["line_fail_count_laundry"] >= 3:
             return
         
-        weather = WeatherService.get_weather(target["weather_city_code"])
+        weather = WeatherService.get_weather(target["city_code"])
 
         if weather is None:
             return  # 天気データ未取得のためスキップ
