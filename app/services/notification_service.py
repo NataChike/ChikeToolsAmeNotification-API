@@ -55,6 +55,7 @@ class NotificationService:
                 chance_of_rain = json.loads(weather["today_chanceOfRain"])
                 message = (
                     f"今日の天気予報は{weather["today_telop"]}です☔\n"
+                    "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
                     f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
                     f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
@@ -67,6 +68,7 @@ class NotificationService:
                 chance_of_rain = json.loads(weather["today_chanceOfRain"])
                 message = (
                     f"明日の天気予報は{weather["tomorrow_telop"]}です☔\n"
+                    "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
                     f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
                     f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
