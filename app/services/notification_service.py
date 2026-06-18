@@ -52,7 +52,7 @@ class NotificationService:
         
         if target["notify_day"] == 0:
             if "雨" in weather["today_telop"]:
-                chance_of_rain = json.loads(weather["today_chanceOfRain"])
+                chance_of_rain = json.loads(weather["today_chance_of_rain"])
                 message = (
                     f"今日の天気予報は{weather["today_telop"]}です☔\n"
                     "外干ししていたら中に避難させましょう"
@@ -65,7 +65,7 @@ class NotificationService:
 
         if target["notify_day"] == 1:
             if "雨" in weather["tomorrow_telop"]:
-                chance_of_rain = json.loads(weather["today_chanceOfRain"])
+                chance_of_rain = json.loads(weather["today_chance_of_rain"])
                 message = (
                     f"明日の天気予報は{weather["tomorrow_telop"]}です☔\n"
                     "外干ししていたら中に避難させましょう"

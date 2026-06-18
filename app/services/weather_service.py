@@ -46,8 +46,8 @@ class WeatherService:
                 if len(forecasts) > 0
                 else None
             ),
-            "today_chanceOfRain": (
-                forecasts[0]["chanceOfRain"]
+            "today_chance_of_rain": (
+                forecasts[0]["chance_of_rain"]
                 if len(forecasts) > 0
                 else None
             ),
@@ -56,8 +56,8 @@ class WeatherService:
                 if len(forecasts) > 1
                 else None
             ),
-            "tomorrow_chanceOfRain": (
-                forecasts[1]["chanceOfRain"]
+            "tomorrow_chance_of_rain": (
+                forecasts[1]["chance_of_rain"]
                 if len(forecasts) > 1
                 else None
             ),
@@ -66,8 +66,8 @@ class WeatherService:
                 if len(forecasts) > 2
                 else None
             ),
-            "day_after_tomorrow_chanceOfRain": (
-                forecasts[2]["chanceOfRain"]
+            "day_after_tomorrow_chance_of_rain": (
+                forecasts[2]["chance_of_rain"]
                 if len(forecasts) > 2
                 else None
             ),
