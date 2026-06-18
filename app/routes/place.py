@@ -4,7 +4,7 @@ from app.services.place_service import PlaceService
 
 router = APIRouter(
     prefix="/api/ame-notification/place",
-    tags=["Weather"]
+    tags=["Place"]
 )
 
 
