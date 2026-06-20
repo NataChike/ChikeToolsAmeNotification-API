@@ -57,10 +57,10 @@ class NotificationService:
                     f"今日の{weather["prefecture"]}{weather["city"]}の天気予報は{weather["today_telop"]}です☔\n"
                     "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
-                    f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
-                    f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
-                    f"12時~18時：{chance_of_rain.get('T12_18', '--')}\n"
-                    f"18時~24時：{chance_of_rain.get('T18_24', '--')}"
+                    f"0時～6時：{chance_of_rain.get('T00_06', '--')}\n"
+                    f"6時～12時：{chance_of_rain.get('T06_12', '--')}\n"
+                    f"12時～18時：{chance_of_rain.get('T12_18', '--')}\n"
+                    f"18時～24時：{chance_of_rain.get('T18_24', '--')}"
                 )
 
         if target["notify_day"] == 1:
@@ -70,10 +70,10 @@ class NotificationService:
                     f"明日の{weather["prefecture"]}{weather["city"]}の天気予報は{weather["tomorrow_telop"]}です☔\n"
                     "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
-                    f"0時~6時：{chance_of_rain.get('T00_06', '--')}\n"
-                    f"6時~12時：{chance_of_rain.get('T06_12', '--')}\n"
-                    f"12時~18時：{chance_of_rain.get('T12_18', '--')}\n"
-                    f"18時~24時：{chance_of_rain.get('T18_24', '--')}"
+                    f"0時～6時：{chance_of_rain.get('T00_06', '--')}\n"
+                    f"6時～12時：{chance_of_rain.get('T06_12', '--')}\n"
+                    f"12時～18時：{chance_of_rain.get('T12_18', '--')}\n"
+                    f"18時～24時：{chance_of_rain.get('T18_24', '--')}"
                 )
 
         if message is None:
