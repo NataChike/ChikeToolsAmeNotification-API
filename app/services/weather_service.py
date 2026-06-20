@@ -2,6 +2,8 @@ import requests
 import logging
 from datetime import datetime, timezone
 
+from app.loaders.city_master_loader import CityMasterLoader
+from app.models.weather.weather_response import WeatherResponse
 from app.repositories.weather_repository import (
     WeatherRepository
 )
@@ -96,4 +98,26 @@ class WeatherService:
     
     @staticmethod
     def get_weather(city_code: str):
-        return WeatherRepository.get_by_city_code(city_code)
+        weather = WeatherRepository.get_by_city_code(city_code)
+        if not weather:
+            return None
+        # city_codeから都道府県・市区町村を取得
+        prefecture = None
+        city = None
+        cities = CityMasterLoader.load()
+        for c in cities:
+            if c["city_code"] == city_code:
+                prefecture = c["prefecture"]
+                city = c["city"]
+                break
+
+        return WeatherResponse(
+            prefecture=prefecture,
+            city=city,
+            today_telop=weather.get("today_telop"),
+            today_chance_of_rain=weather.get("today_chance_of_rain"),
+            tomorrow_telop=weather.get("tomorrow_telop"),
+            tomorrow_chance_of_rain=weather.get("tomorrow_chance_of_rain"),
+            day_after_tomorrow_telop=weather.get("day_after_tomorrow_telop"),
+            day_after_tomorrow_chance_of_rain=weather.get("day_after_tomorrow_chance_of_rain"),
+        )
