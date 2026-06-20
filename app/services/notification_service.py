@@ -51,10 +51,10 @@ class NotificationService:
             return  # 天気データ未取得のためスキップ
         
         if target["notify_day"] == 0:
-            if "雨" in weather["today_telop"]:
-                chance_of_rain = json.loads(weather["today_chance_of_rain"])
+            if "雨" in weather.today_telop:
+                chance_of_rain = json.loads(weather.today_chance_of_rain)
                 message = (
-                    f"今日の{weather["prefecture"]}{weather["city"]}の天気予報は{weather["today_telop"]}です☔\n"
+                    f"今日の{weather.prefecture}{weather.city}の天気予報は{weather.today_telop}です☔\n"
                     "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
                     f"0時～6時：{chance_of_rain.get('T00_06', '--')}\n"
@@ -67,7 +67,7 @@ class NotificationService:
             if "雨" in weather["tomorrow_telop"]:
                 chance_of_rain = json.loads(weather["today_chance_of_rain"])
                 message = (
-                    f"明日の{weather["prefecture"]}{weather["city"]}の天気予報は{weather["tomorrow_telop"]}です☔\n"
+                    f"明日の{weather.prefecture}{weather.city}の天気予報は{weather.tomorrow_telop}です☔\n"
                     "外干ししていたら中に避難させましょう"
                     "降水確率は以下の通りです。\n"
                     f"0時～6時：{chance_of_rain.get('T00_06', '--')}\n"
